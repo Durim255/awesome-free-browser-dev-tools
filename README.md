@@ -72,6 +72,7 @@ Useful when you're on a locked-down work laptop, a Chromebook, someone else's co
 
 - [Squoosh](https://squoosh.app) - Compress and convert images in the browser.
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) - Optimize SVG files with a visual UI for SVGO.
+- [Photo Tool Shed WebP to PNG](https://phototoolshed.com/webp-to-png/) - Convert WebP images to PNG in the browser without uploading them.
 
 ## Markdown & documents
 
