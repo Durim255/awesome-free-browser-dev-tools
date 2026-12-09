@@ -60,6 +60,7 @@ Useful when you're on a locked-down work laptop, a Chromebook, someone else's co
 ## Diff & text
 
 - [HTML Suite: Diff Checker](https://htmlsuite.com/diff-checker) - Compare two texts side by side.
+- [Text Tool Shed](https://texttoolshed.com/) - Compare text, clean pasted content and count words without an account.
 - [HTML Suite: Word to HTML](https://htmlsuite.com/word-to-html) - Paste from Word or Google Docs and get clean HTML.
 
 ## Colors & accessibility
