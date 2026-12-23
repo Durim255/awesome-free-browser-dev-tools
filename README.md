@@ -70,6 +70,7 @@ Useful when you're on a locked-down work laptop, a Chromebook, someone else's co
 
 ## Images & SVG
 
+- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.
 - [Squoosh](https://squoosh.app) - Compress and convert images in the browser.
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) - Optimize SVG files with a visual UI for SVGO.
 
