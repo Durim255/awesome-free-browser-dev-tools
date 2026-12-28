@@ -50,6 +50,7 @@ Useful when you're on a locked-down work laptop, a Chromebook, someone else's co
 
 - [regex101](https://regex101.com) - Regex tester with explanations, debugger and multiple flavors.
 - [RegExr](https://regexr.com) - Learn, build and test regular expressions.
+- [Online Ctrl+H](https://ctrlh.pages.dev/) - Free find and replace in the browser with regex, match case, whole word and per-line options, no signup, with text processed locally.
 
 ## Encoding, decoding & tokens
 
