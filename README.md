@@ -88,6 +88,7 @@ Useful when you're on a locked-down work laptop, a Chromebook, someone else's co
 ## Misc
 
 - [crontab.guru](https://crontab.guru) - Understand and write cron expressions.
+- [FreeWebApp Crontab Generator](https://freewebapp.pages.dev/crontab-generator) - Build and explain cron expressions in the browser, no signup.
 - [HTML Suite: Unix Timestamp Converter](https://htmlsuite.com/unix-timestamp-converter) - Convert timestamps to dates and back.
 - [HTML Suite: UUID Generator](https://htmlsuite.com/uuid-generator) - Generate UUIDs.
 
